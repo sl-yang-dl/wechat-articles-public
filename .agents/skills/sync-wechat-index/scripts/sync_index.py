@@ -271,7 +271,6 @@ def main():
         check(repo, arts)
         return
     if args.cmd == "sync":
-        rebuild_index(repo, arts)
         rebuild_readme(repo, arts)
         print("done. 缺失项:")
         check(repo, arts)
