@@ -1,0 +1,56 @@
+---
+layout: default
+title: 初三家长常搜的问题 · 作业不慌记
+description: 初三家长常搜的问题都在这里：数学错题总错怎么办、辅导作业气到爆炸怎么办、孩子不肯跟我聊天怎么办……每个问题都链到一篇真实记录。
+---
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <h1>初三家长常搜的问题</h1>
+      <p class="tag">数学错题、辅导作业、和孩子好好说话……<br>每个问题，都链到一篇真实记录。</p>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <p class="lead">下面按你最可能搜的场景整理。点任意一个问题，读到一位初三家长的真实经历与反思。</p>
+
+  {% assign arts = site.pages | where_exp: "p", "p.path contains 'articles/2026'" | sort: "date" | reverse %}
+  {% assign cats = "初三冲刺|错题与学习方法|父子沟通与情绪|钱花得值不值|运营反思" | split: "|" %}
+  {% for c in cats %}
+    {% assign items = arts | where_exp: "x", "x.category == c" %}
+    {% if items.size > 0 %}
+  <h2>{{ c }}</h2>
+  <div class="qa-list">
+    {% for a in items %}
+      {% assign kws = a.search_words | split: "、" %}
+      <section class="qa">
+        <h3><a href="{{ a.url | relative_url }}">{{ kws[0] }}</a></h3>
+        <p class="qa-sum">{{ a.summary }} <a class="qa-more" href="{{ a.url | relative_url }}">阅读这篇真实记录 →</a></p>
+        <p class="qa-tags">
+          {% for kw in kws offset:1 %}<a class="kw" href="{{ a.url | relative_url }}">{{ kw }}</a>{% endfor %}
+          {% if a.mp_url %}<a class="kw kw-mp" href="{{ a.mp_url }}" target="_blank" rel="noopener">读公众号原文 ↗</a>{% endif %}
+        </p>
+      </section>
+    {% endfor %}
+  </div>
+    {% endif %}
+  {% endfor %}
+
+  <h2>还想找什么？</h2>
+  <p class="lead">更多记录在 <a href="{{ '/' | relative_url }}">首页全部文章</a>。也可以微信搜一搜「作业不慌记」关注公众号。</p>
+</div>
+
+<style>
+.qa-list{display:flex;flex-direction:column;gap:10px;margin:0 0 14px;}
+.qa{padding:16px 18px;border:1px solid var(--line);border-radius:16px;background:var(--card);}
+.qa h3{margin:0 0 6px;font-size:17px;line-height:1.5;}
+.qa h3 a{color:var(--brand);}
+.qa-sum{margin:0 0 10px;color:var(--muted);font-size:14px;line-height:1.7;}
+.qa-more{color:var(--brand);font-weight:600;white-space:nowrap;}
+.qa-tags{margin:0;}
+.qa-tags .kw{display:inline-block;background:var(--brand-soft);color:var(--brand);border-radius:999px;padding:4px 12px;margin:4px 6px 0 0;font-size:12px;text-decoration:none;}
+.qa-tags .kw:hover{filter:brightness(.97);}
+.qa-tags .kw-mp{background:#fff;border:1px solid var(--brand);}
+.lead{color:#7a4a3a;font-size:15px;margin:6px 0 22px;line-height:1.8;}
+</style>
