@@ -11,6 +11,20 @@
 <meta name="description" content="{{ page.summary | default: page.description | default: site.description }}">
 <link rel="canonical" href="{{ site.url }}{{ site.baseurl }}{{ page.url }}">
 <title>{{ page.title }}{% unless page.title contains '作业不慌记' %}｜作业不慌记{% endunless %}</title>
+{% assign og_title = page.title | default: site.title %}
+{% assign og_desc = page.summary | default: page.description | default: site.description %}
+{% assign og_image = page.cover | default: 'assets/gh_qrcode.jpg' %}
+<meta property="og:type" content="{% if page.path contains 'articles/' %}article{% else %}website{% endif %}">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:title" content="{{ og_title }}">
+<meta property="og:description" content="{{ og_desc }}">
+<meta property="og:url" content="{{ site.url }}{{ site.baseurl }}{{ page.url }}">
+<meta property="og:image" content="{{ site.url }}{{ site.baseurl }}/{{ og_image }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ og_title }}">
+<meta name="twitter:description" content="{{ og_desc }}">
+<meta name="twitter:image" content="{{ site.url }}{{ site.baseurl }}/{{ og_image }}">
+{% if site.baidu_verify %}<meta name="baidu-site-verification" content="{{ site.baidu_verify }}">{% endif %}
 <style>
 :root{
   --ink:#2b2622; --muted:#8a8079; --line:#f0e9e4;
@@ -75,6 +89,13 @@ footer.cta{background:linear-gradient(135deg,#fff1ec,#ffe2d4);margin-top:52px;}
 .cta p{margin:6px 0;color:#7a4a3a;}
 .cta img{width:140px;height:140px;border-radius:18px;border:5px solid #fff;box-shadow:0 10px 28px rgba(239,91,59,.22);margin-top:16px;}
 .cta .note{font-size:12px;line-height:1.8;color:#a07a68;margin:18px auto 0;max-width:520px;}
+
+/* 长尾词可见区块（文章页底部） */
+.longtail{margin:34px 0 8px;padding:18px 20px;background:var(--brand-soft);border-radius:16px;}
+.longtail h2{margin:0 0 12px;font-size:18px;}
+.longtail h2::before{height:18px;}
+.longtail p{margin:0;}
+.longtail .kw{display:inline-block;background:#fff;color:var(--brand);border:1px solid var(--brand);border-radius:999px;padding:5px 13px;margin:6px 7px 0 0;font-size:13px;line-height:1.4;}
 
 /* 文章页 */
 .post{max-width:740px;margin:0 auto;padding:30px 18px 56px;}

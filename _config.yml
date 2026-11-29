@@ -10,3 +10,7 @@ defaults:
       path: "articles/2026"
     values:
       layout: "article"
+
+# 百度站长平台验证（选填）：在 https://ziyuan.baidu.com 添加站点后，
+# 复制「HTML 标签验证」里的 content 值填到这里，构建时会自动注入 <head> 的验证 meta。
+baidu_verify:

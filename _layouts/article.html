@@ -25,4 +25,13 @@ layout: default
 }
 </script>
 
+{% if page.search_words %}
+<section class="longtail">
+  <h2>也许你也在找</h2>
+  <p>
+    {% assign kws = page.search_words | split: "、" %}
+    {% for kw in kws %}<span class="kw">{{ kw | strip }}</span>{% endfor %}
+  </p>
+</section>
+{% endif %}
 {% include subscribe.html %}
