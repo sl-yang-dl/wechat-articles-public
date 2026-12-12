@@ -15,6 +15,7 @@
 ## 文章（公众号）
 | 日期 | 标题 | 封面 |
 | --- | --- | --- |
+| 2026-12-12 | [我和儿子聊天，最终都会绕到学习上](https://mp.weixin.qq.com/s/qxBWeiTYdWNntGxYH7dGdg) | [<img src="covers/thumbs/2026-12-12 我和儿子聊天，最终都会绕到学习上.png" width="140" alt="封面">](covers/2026-12-12 我和儿子聊天，最终都会绕到学习上.png) |
 | 2026-11-27 | [我每天在群里找孩子分数，我在找什么？](https://mp.weixin.qq.com/s/R5Sb1S1Aa0r_irC1vYfIFw) | [<img src="covers/thumbs/2026-11-27-我每天在群里找孩子分数我在找什么.png" width="140" alt="封面">](covers/2026-11-27-我每天在群里找孩子分数我在找什么.png) |
 | 2026-11-21 | [儿子说：爸，我不敢跟你聊天了](https://mp.weixin.qq.com/s/dwHFH8alYNIc3aWYo5iT8g) | [<img src="covers/thumbs/2026-11-21-儿子说：爸，我不敢跟你聊天了.png" width="140" alt="封面">](covers/2026-11-21-儿子说：爸，我不敢跟你聊天了.png) |
 | 2026-11-19 | [初三家长，看中考学霸视频，写笔记，找方法](https://mp.weixin.qq.com/s/FAGAoreUl8xSMMEibd5cwQ) | [<img src="covers/thumbs/2026-11-19-初三家长看中考学霸视频写笔记找方法.png" width="140" alt="封面">](covers/2026-11-19-初三家长看中考学霸视频写笔记找方法.png) |
@@ -36,7 +37,7 @@
 | 2026-10-12 | [孩子做错题，我学会了不慌](https://mp.weixin.qq.com/s/VHPZefik-Ui4th8Uj1My_g) | [<img src="covers/thumbs/2026-10-12-孩子做错题我学会了不慌.png" width="140" alt="封面">](covers/2026-10-12-孩子做错题我学会了不慌.png) |
 
 ## 主题合集
-换个角度看这 19 篇（点击跳转公众号）：
+换个角度看这 20 篇（点击跳转公众号）：
 
 - 🔥 **初三冲刺**：[初三家长，看中考学霸视频，写笔记，找方法](https://mp.weixin.qq.com/s/FAGAoreUl8xSMMEibd5cwQ) · [期中成绩出来后，我冷静了2天，一场对话后心凉了](https://mp.weixin.qq.com/s/eJGbbXwKJu_zIeS436CY1Q) · [初三儿子期中成绩出来了，猜猜我？](https://mp.weixin.qq.com/s/ReEyFzhbpCmlM7XQ8J4Pdw) · [写给期中考试前的初三儿子：考好考坏，那双鞋都给你买](https://mp.weixin.qq.com/s/_A46cJc2XzBAl8u4GNZHMQ) · [初三儿子的作业，还得一遍遍催，你们也这样吗？](https://mp.weixin.qq.com/s/0OGcSUh3K4abvgWhcOeDJQ) · [我先不慌了，他才不慌：跟儿子说“考个普高吧”那天](https://mp.weixin.qq.com/s/ilVMZWyWGLUG9VfaSgjdUQ)
 - 📕 **错题与学习方法**：[孩子的学习，奖励有用吗](https://mp.weixin.qq.com/s/wg_d0qyx81qrcUtgBXu8yw) · [数学取值范围的题，80% 都错：我真的没办法了](https://mp.weixin.qq.com/s/gsJ2QAD-iqfkJ1L5oOmscA) · [孩子做错题，我学会了不慌](https://mp.weixin.qq.com/s/VHPZefik-Ui4th8Uj1My_g)
@@ -47,6 +48,7 @@
 ## 原文（仓库 .md 草稿）
 点击在新窗口打开仓库内的 .md 源文件（文件名以日期开头，已按时间倒序排列）：
 
+- <a href="articles/2026/2026-12-12 我和儿子聊天，最终都会绕到学习上.md" target="_blank">2026-12-12 我和儿子聊天，最终都会绕到学习上.md</a>
 - <a href="articles/2026/2026-11-27-我每天在群里找孩子分数我在找什么.md" target="_blank">2026-11-27-我每天在群里找孩子分数我在找什么.md</a>
 - <a href="articles/2026/2026-11-21-儿子说：爸，我不敢跟你聊天了.md" target="_blank">2026-11-21-儿子说：爸，我不敢跟你聊天了.md</a>
 - <a href="articles/2026/2026-11-19-初三家长看中考学霸视频写笔记找方法.md" target="_blank">2026-11-19-初三家长看中考学霸视频写笔记找方法.md</a>
